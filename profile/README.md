@@ -1,3 +1,15 @@
+<!-- AI-NOW-BRAND:START -->
+![AI Now Open Knowledge](assets/banner.png)
+
+<table><tr>
+<td align="center"><img src="assets/humanities.png" width="100" alt="Humanities"><br>Humanities</td>
+<td align="center"><img src="assets/science.png" width="100" alt="Science"><br>Science</td>
+<td align="center"><img src="assets/engineering.png" width="100" alt="Engineering"><br>Engineering</td>
+<td align="center"><img src="assets/practical.png" width="100" alt="Practical Knowledge"><br>Practical Knowledge</td>
+<td align="center"><img src="assets/infrastructure.png" width="100" alt="Infrastructure"><br>Infrastructure</td>
+</tr></table>
+<!-- AI-NOW-BRAND:END -->
+
 # AI Now Open Knowledge
 
 **For Humans. For All. For Everyone.**
